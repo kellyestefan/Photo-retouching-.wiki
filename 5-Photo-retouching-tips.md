@@ -1,4 +1,4 @@
-Making a photograph perfect into the maximum feasible scope is what every service provider offering image janitorial products and services strive to get. There are specific unusually surgical methods and secrets which might be of enormous assistance. Five important [photo retouching](https://www.pinkart-ltd.com/en/our-expertises/)tips among them are as follows.
+Making a photograph perfect into the maximum feasible scope is what every service provider offering image janitorial products and services strive to get. There are specific unusually surgical methods and secrets which might be of enormous assistance. Five important [photo retouching](https://www.pinkart-ltd.com/en/reference/category/image-retouch/) tips among them are as follows.
 
 1. Produce a Strategy
 
